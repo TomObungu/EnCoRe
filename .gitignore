@@ -2,3 +2,4 @@ build
 .cache
 *.json
 *.sublime-project
+*.sublime-workspace
